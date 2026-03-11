@@ -51,6 +51,16 @@ A VPS infrastructure control panel built with:
 
 ---
 
+## 🧠 Infrastructure Interests
+
+- Container orchestration
+- Virtualization systems
+- Cloud control panels
+- DevOps automation
+- Linux infrastructure
+
+---
+
 ## 📫 Contact
 
 Discord: coming soon  

@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋 I'm Hycroe
 
-<!--
-**hycroedev/hycroedev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Infrastructure / Cloud builder  
+🐧 Linux & VPS automation  
+⚡ Building Hycroe Cloud Panel
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+![Linux](https://img.shields.io/badge/Linux-black?logo=linux)
+![Python](https://img.shields.io/badge/Python-yellow?logo=python)
+![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
+![FastAPI](https://img.shields.io/badge/FastAPI-green?logo=fastapi)
+![Incus](https://img.shields.io/badge/Incus-orange)
+![Git](https://img.shields.io/badge/Git-red?logo=git)
+![VSCode](https://img.shields.io/badge/VSCode-blue?logo=visual-studio-code)
+
+---
+
+## 🔧 Current Project
+
+**Hycroe Cloud Panel**
+
+A VPS infrastructure control panel built with:
+
+- FastAPI backend
+- Incus container management
+- Web console
+- Billing system
+- Node monitoring
+- Admin control panel
+
+---
+
+## 📊 GitHub Stats
+
+![stats](https://github-readme-stats.vercel.app/api?username=hycroedev&show_icons=true&theme=dark)
+
+![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hycroedev&layout=compact&theme=dark)
+
+---
+
+## 🌍 What I Like Building
+
+- VPS automation
+- Infrastructure tools
+- Container management
+- Cloud panels
+- DevOps systems
+
+---
+
+## 📫 Contact
+
+Discord: coming soon  
+Projects: https://github.com/hycroedev

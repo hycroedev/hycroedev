@@ -1,7 +1,7 @@
 # Hi 👋 I'm Hycroe
 
 🚀 Infrastructure / Cloud builder  
-🐧 Linux & VPS automation  
+🐧 Linux & Containers automation  
 ⚡ Building Hycroe Cloud Panel
 
 ---
@@ -43,7 +43,7 @@ A VPS infrastructure control panel built with:
 
 ## 🌍 What I Like Building
 
-- VPS automation
+- Automation
 - Infrastructure tools
 - Container management
 - Cloud panels
